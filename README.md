@@ -9,11 +9,11 @@
 
 | # | Student Name | University ID | Section | Project Role & Contribution |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Ahmed Almutairi | `441108636` | `XXXX` | Doubly Linked List (`PatientList` core structure, Add & Print) |
-| 2 | Saud Albeshri  | `441108626` | `XXXX` | Search, Edit, and Delete operations in `PatientList` |
-| 3 | Saleh Almubarak | `442106343` | `XXXX` | Regular Clinic Queue (`RegularQueue` – FIFO implementation) |
-| 4 | Mohammad  Almani | `431109297` | `XXXX` | Emergency Priority Queue (`EmergencyPriorityQueue` – Max-Heap) |
-| 5 | Faris Alotaibi | `451110193` | `XXXX` | File Handling (`patients.txt` I/O), Input Validation & Main Menu |
+| 1 | Ahmed Almutairi | `441108636` | `6007` | Doubly Linked List (`PatientList` core structure, Add & Print) |
+| 2 | Saud Albeshri  | `441108626` | `6007` | Search, Edit, and Delete operations in `PatientList` |
+| 3 | Saleh Almubarak | `442106343` | `6007` | Regular Clinic Queue (`RegularQueue` – FIFO implementation) |
+| 4 | Mohammad  Almani | `431109297` | `6007` | Emergency Priority Queue (`EmergencyPriorityQueue` – Max-Heap) |
+| 5 | Faris Alotaibi | `451110193` | `6007` | File Handling (`patients.txt` I/O), Input Validation & Main Menu |
 
 ---
 
